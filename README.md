@@ -8,6 +8,10 @@ How much profit do we lose when we round a fractional knapsack solution? This ex
 
 The rounded solution matched the optimum in **3 of 10** instances. The mean profit gap was **4.27%** and the largest was **8.89%** in the recorded Gurobi 12.0.1 run.
 
+![Rounding profit gaps by seed, from 0% to 8.89%; three seeds match the integer optimum.](docs/rounding-profit-gap.svg)
+
+The chart measures profit lost relative to the exact integer optimum, not the distance from the LP upper bound. See [results.csv](results.csv) for all ten runs.
+
 | Seed | Capacity | LP upper bound | IP optimum | Rounded profit | Weight used after repair | Profit gap |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 672 | 10 | 47 | 45 | 41 | 8 | 8.89% |
