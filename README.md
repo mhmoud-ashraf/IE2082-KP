@@ -1,6 +1,6 @@
 # 0–1 knapsack with Gurobi
 
-How much profit do we lose when we round a fractional knapsack solution? This experiment compares an exact integer program (IP) with a rounding heuristic on ten 50-item instances from Assignment 5, Part B of **IE 2082 Linear Optimization** at the University of Pittsburgh.
+How much profit do we lose when we round a fractional knapsack solution? This experiment compares an exact integer program (IP) with a rounding heuristic on ten 50-item instances. This project was developed for the **IE 2082 Linear Optimization** class assignment at the University of Pittsburgh.
 
 [Explore the notebook](KP.ipynb) · [View all ten results](results.csv) · [Original assignment table](IP_LP_KP_Output.csv)
 
