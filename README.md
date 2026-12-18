@@ -54,6 +54,6 @@ $$
 
 [experiment.py](experiment.py) runs both models using the shared [formulation](model.py). The [generator](InstanceGeneratorKP.py) and [reader](InstanceReaderKP.py) also support text files with an item count and capacity on the first line, followed by one `id weight profit` row per item.
 
-### Comparing with the assignment
+### A revision
 
 The original CSV preserves the submitted values. Its `objVal_LP` column reports the heuristic result. The original notebook started from the fractional objective and subtracted removed items, which could misstate the profit of the final selection. The new CSV separates `lp_bound` from `rounded_profit` and records each seed. All ten IP optima agree with the submission. The capacity-16 case originally reported 69 after rounding. The run above gives 63. When several LP solutions are optimal, the solver's choice can affect rounding.
